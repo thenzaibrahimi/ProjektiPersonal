@@ -1,0 +1,8 @@
+<aside class="sidebar">    
+<?php
+if(is_active_sidebar('sidebar-main'))
+{
+    dynamic_sidebar('sidebar-main');
+} 
+?>
+</aside>
